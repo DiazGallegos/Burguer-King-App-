@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "726887529204",
+    "project_id": "bkapp-1a812",
+    "storage_bucket": "bkapp-1a812.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726887529204:android:afa9116fe3fa9cdf9a7ca1",
+        "android_client_info": {
+          "package_name": "com.demo.burgerking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlEN43gvtXc5t2sUZJ3sY2No962-lZjmA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
